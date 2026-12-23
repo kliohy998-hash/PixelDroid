@@ -39,7 +39,7 @@ a conta é criada/logada na instância do adulto. Interface no idioma do upstrea
 
 ## Compilar
 
-Java 17 + Android SDK 37:
+Java 21 (o kapt precisa ler dependências Java 21) + Android SDK 37:
 
 ```
 ./gradlew :app:assembleDebug
