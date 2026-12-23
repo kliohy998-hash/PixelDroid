@@ -46,3 +46,17 @@ Java 17 + Android SDK 37:
 ```
 
 O APK de debug sai em `app/build/outputs/apk/debug/`.
+
+## Dependência android-media-editor 4.7 (incluída como código-fonte)
+
+O app usa o editor de mídia `pixeldroid/android-media-editor` 4.7 (GPL-3.0,
+tag `4.7` = commit `9f23252e00c12e7822eff923816de3da75202735` em
+https://gitlab.com/pixeldroid/android-media-editor). O artefato do JitPack
+(`org.pixeldroid.pixeldroid:android-media-editor:4.7`) não é mais servido sem
+assinatura ativa do GitLab no JitPack (HTTP 403), então o código-fonte da tag
+4.7 foi incluído neste repo em `android-media-editor/` (LICENSE GPL-3.0 mantida
+em `android-media-editor/LICENSE`) como módulos locais
+`:media-editor-common`, `:media-editor-photo` e `:media-editor-video` — sem
+nenhuma outra mudança no código deles além de remover os blocos de publicação
+Maven/JitPack dos `build.gradle` dos módulos e os arquivos de build avulsos da
+raiz (wrapper/settings próprios).

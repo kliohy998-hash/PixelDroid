@@ -6,3 +6,9 @@ include ':app'
 include ':scrambler'
 project(':scrambler').projectDir = new File(rootDir, 'scrambler/scrambler/')
 include ':pixel_common'
+include ':media-editor-common'
+project(':media-editor-common').projectDir = new File(rootDir, 'android-media-editor/common')
+include ':media-editor-photo'
+project(':media-editor-photo').projectDir = new File(rootDir, 'android-media-editor/photoEditor')
+include ':media-editor-video'
+project(':media-editor-video').projectDir = new File(rootDir, 'android-media-editor/videoEditor')

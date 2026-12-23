@@ -19,7 +19,7 @@ jobs:
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
           sdkmanager --version
           yes | sdkmanager --licenses >/dev/null || true
-          sdkmanager "platforms;android-37.0" "platform-tools"
+          sdkmanager "platforms;android-37.0" "platforms;android-36" "platform-tools"
           if [ -d "$ANDROID_HOME/platforms/android-37.0" ] && [ ! -e "$ANDROID_HOME/platforms/android-37" ]; then ln -s "$ANDROID_HOME/platforms/android-37.0" "$ANDROID_HOME/platforms/android-37"; fi
           sdkmanager "build-tools;37.0.0" || sdkmanager "build-tools;36.0.0" || true
           sdkmanager --list_installed | grep -E 'platforms;android-37|build-tools' || true

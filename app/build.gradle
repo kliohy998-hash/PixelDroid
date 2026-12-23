@@ -231,7 +231,11 @@ dependencies {
     implementation 'io.reactivex.rxjava3:rxandroid:3.0.2'
     implementation 'com.github.connyduck:sparkbutton:4.1.0'
 
-    implementation 'org.pixeldroid.pixeldroid:android-media-editor:4.7'
+    // HalisTube: android-media-editor 4.7 vendored as local modules (see HALISTUBE.md);
+    // JitPack no longer serves the GitLab-built artifact (subscription 403).
+    implementation project(path: ':media-editor-photo')
+    implementation project(path: ':media-editor-video')
+    implementation project(path: ':media-editor-common')
     implementation project(path: ':scrambler')
     implementation project(path: ':pixel_common')
 
