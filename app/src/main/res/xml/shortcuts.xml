@@ -7,7 +7,7 @@
         android:shortcutLongLabel="@string/new_post_shortcut_long">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="org.pixeldroid.app"
+            android:targetPackage="app.halistube.pixelfed"
             android:targetClass="org.pixeldroid.app.postCreation.camera.CameraActivity" />
         <categories android:name="android.shortcut.conversation" />
         <capability-binding android:key="actions.intent.CREATE_MESSAGE" />

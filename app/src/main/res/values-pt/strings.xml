@@ -8,7 +8,7 @@
     <string name="auth_failed">Não foi possível autenticar</string>
     <string name="token_error">Erro ao obter chave de acesso</string>
     <string name="instance_error">Não foi possível obter informação da instância</string>
-    <string name="app_name">PixelDroid</string>
+    <string name="app_name">HalisTube</string>
     <string name="instance_not_pixelfed_continue">OK, continuar mesmo assim</string>
     <string name="instance_not_pixelfed_cancel">Cancelar a entrada</string>
     <string name="title_activity_settings2">Definições</string>
