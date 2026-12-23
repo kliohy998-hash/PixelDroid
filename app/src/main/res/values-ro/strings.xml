@@ -52,7 +52,7 @@
     <string name="switch_to_grid">Schimbă la vizualizare tip grilă</string>
     <string name="switch_to_carousel">Schimbă la vizualizare tip carusel</string>
     <string name="save_image_description">Salvează descrierea imaginii</string>
-    <string name="app_name">PixelDroid</string>
+    <string name="app_name">HalisTube</string>
     <string name="verify_credentials">Nu s-au putut obține informații despre utilizator</string>
     <string name="poll_notification">Votul lui %1$s s-a încheiat</string>
     <string name="instance_not_pixelfed_warning">Aceasta nu pare a fi o sesiune Pixelfed, aplicația ar putea avea erori neașteptate.</string>

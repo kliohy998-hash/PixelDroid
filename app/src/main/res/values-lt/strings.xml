@@ -17,7 +17,7 @@
     <string name="always_show_nsfw">Visada rodyti jautrų turinį</string>
     <string name="followed_notification">%1$s seka jus</string>
     <string name="mention_notification">%1$s paminėjo jus</string>
-    <string name="app_name">PixelDroid</string>
+    <string name="app_name">HalisTube</string>
     <string name="menu_account">Mano profilis</string>
     <string name="registration_failed">Nepavyko užregistruoti programos su šiuo serveriu.</string>
     <string name="instance_error">Nepavyko gauti serverio informacijos.</string>

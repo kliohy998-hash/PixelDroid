@@ -120,6 +120,6 @@
     <string name="title_activity_settings2">Asetukset</string>
     <string name="menu_settings">Asetukset</string>
     <string name="menu_account">Profiili</string>
-    <string name="app_name">PixelDroid</string>
+    <string name="app_name">HalisTube</string>
     <string name="auth_failed">Tunnistautuminen epäonnistui</string>
 </resources>

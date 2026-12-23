@@ -20,7 +20,7 @@
     <string name="NoCommentsToShow">Эта запись без комментариев …</string>
     <string name="domain_of_your_instance">Доменное имя вашего сервера</string>
     <string name="connect_to_pixelfed">Подключить к Pixelfed</string>
-    <string name="app_name">PixelDroid</string>
+    <string name="app_name">HalisTube</string>
     <string name="menu_account">Мой Профиль</string>
     <string name="menu_settings">Настройки</string>
     <string name="invalid_domain">Недопустимый домен</string>

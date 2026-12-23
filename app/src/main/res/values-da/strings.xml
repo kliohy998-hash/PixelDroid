@@ -30,7 +30,7 @@
     <string name="instance_not_pixelfed_cancel">Afbryd login</string>
     <string name="instance_not_pixelfed_continue">OK, fortsat alligevel</string>
     <string name="instance_not_pixelfed_warning">Det ser ikke ud til at være en Pixelfed instans, så appen vil muligvis standse uforventet.</string>
-    <string name="app_name">PixelDroid</string>
+    <string name="app_name">HalisTube</string>
     <string name="instance_error">Kunne ikke hente instans information</string>
     <string name="token_error">Fejl ved hentning af token</string>
     <string name="verify_credentials">Kunne ikke hente bruger info</string>

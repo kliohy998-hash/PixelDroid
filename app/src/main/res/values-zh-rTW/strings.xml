@@ -65,7 +65,7 @@
     <string name="feed_failed">無法獲得Feed</string>
     <string name="unknown_error_in_error">未知錯誤，看看伺服器是否停運:%1$s</string>
     <string name="browser_launch_failed">無法拉起瀏覽器，你有安裝嗎？</string>
-    <string name="app_name">PixelDroid</string>
+    <string name="app_name">HalisTube</string>
     <string name="instance_not_pixelfed_warning">這看起來不是個Pixelfed實例，應用可能會以意想不到的方式崩潰。</string>
     <string name="liked_notification">%1$s 喜歡了你的貼文</string>
     <string name="upload_post_success">成功上載了貼文</string>
