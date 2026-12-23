@@ -76,7 +76,7 @@ dependencies {
     // To use Kotlin Symbol Processing (KSP)
     ksp "androidx.room:room-compiler:$room_version"
 
-    implementation project(path: ':common')
+    implementation project(path: ':media-editor-common')
 
     implementation 'com.github.bumptech.glide:glide:5.0.5'
     ksp 'com.github.bumptech.glide:ksp:5.0.5'

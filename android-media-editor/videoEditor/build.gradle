@@ -59,7 +59,7 @@ dependencies {
         exclude group: "com.android.support"
     }
 
-    implementation project(path: ':common')
+    implementation project(path: ':media-editor-common')
 
 
     //Video editor dependencies
